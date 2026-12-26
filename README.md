@@ -135,6 +135,9 @@ pip install pandas numpy scikit-learn matplotlib scipy
 
 Open the Jupyter Notebook in Google Colab or Jupyter Notebook and execute the cells in sequence.
 
+### 4. Trello
+https://trello.com/invite/b/6b2f99a4a552fcbdd2aeaed4/ATTI74325771765f457edcc6210a146e72e9AAC44F1E/bias-and-fairness-in-candidate-screening
+
 ## Ethical Considerations
 
 This project examines AI fairness from the perspective of professional responsibility, including:
